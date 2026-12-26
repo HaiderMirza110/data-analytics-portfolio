@@ -1,0 +1,104 @@
+sku_id,category,stock_qty,lead_time_days,price,attr_complete_flag,updated_at,problems
+SKU-0008,Safety Gear,93,14,17.5,0,2026-04-27,incomplete_attributes
+SKU-0010,Lighting,-20,5,62.29,1,2026-02-06,negative_stock
+SKU-0012,Safety Gear,84,30,54.94,0,2026-01-17,incomplete_attributes
+SKU-0017,Garden,203,21,57.59,0,2026-07-15,incomplete_attributes
+SKU-0024,Garden,0,14,114.27,0,2026-09-06,incomplete_attributes
+SKU-0028,Storage,0,5,18.96,0,2026-10-11,incomplete_attributes
+SKU-0029,Garden,2,3,88.45,0,2026-02-04,incomplete_attributes
+SKU-0034,Storage,205,30,25.3,0,2026-10-02,incomplete_attributes
+SKU-0035,Storage,0,5,49.0,0,2026-02-08,incomplete_attributes
+SKU-0038,Storage,103,3,33.05,0,2026-07-19,incomplete_attributes
+SKU-0040,Storage,0,7,40.48,0,2026-10-05,incomplete_attributes
+SKU-0055,Storage,110,14,11.35,0,2026-03-18,incomplete_attributes
+SKU-0057,Hand Tools,231,30,58.55,0,2026-07-03,incomplete_attributes
+SKU-0067,Safety Gear,231,14,17.36,0,2026-08-12,incomplete_attributes
+SKU-0078,Storage,63,5,101.85,0,2026-02-24,incomplete_attributes
+SKU-0079,Storage,206,21,82.51,0,2026-05-08,incomplete_attributes
+SKU-0095,Hand Tools,14,7,19.66,0,2026-01-21,incomplete_attributes
+SKU-0104,Storage,-14,5,112.73,1,2026-05-19,negative_stock
+SKU-0113,Storage,65,5,26.89,0,2026-03-03,incomplete_attributes
+SKU-0119,Hand Tools,221,10,,0,2026-09-09,missing_price;incomplete_attributes
+SKU-0125,Hand Tools,177,14,32.44,0,2026-05-28,incomplete_attributes
+SKU-0127,Safety Gear,240,5,,1,2026-03-18,missing_price
+SKU-0143,Storage,121,5,73.95,0,2026-04-08,incomplete_attributes
+SKU-0148,Garden,60,30,95.76,0,2026-08-31,incomplete_attributes
+SKU-0156,Storage,0,7,136.48,0,2026-01-29,incomplete_attributes
+SKU-0157,Lighting,-17,5,26.51,1,2026-04-03,negative_stock
+SKU-0182,Hand Tools,165,21,39.05,0,2026-06-20,incomplete_attributes
+SKU-0187,Garden,33,21,57.46,0,2026-02-02,incomplete_attributes
+SKU-0191,Hand Tools,233,10,11.82,0,2026-11-08,incomplete_attributes
+SKU-0201,Garden,90,30,72.08,0,2026-05-23,incomplete_attributes
+SKU-0205,Garden,145,21,55.28,0,2026-11-21,incomplete_attributes
+SKU-0211,Hand Tools,-9,3,8.4,1,2026-04-19,negative_stock
+SKU-0231,Safety Gear,0,21,47.07,0,2026-02-18,incomplete_attributes
+SKU-0238,Safety Gear,214,21,62.44,0,2026-06-22,incomplete_attributes
+SKU-0250,Storage,2,3,12.66,0,2026-03-18,incomplete_attributes
+SKU-0259,Garden,0,14,,1,2026-08-26,missing_price
+SKU-0261,Hand Tools,12,30,18.37,0,2026-06-08,incomplete_attributes
+SKU-0262,Safety Gear,209,14,35.77,0,2026-04-08,incomplete_attributes
+SKU-0266,Storage,0,14,149.31,0,2026-05-31,incomplete_attributes
+SKU-0277,Storage,0,21,72.32,0,2026-06-13,incomplete_attributes
+SKU-0289,Lighting,145,3,75.32,0,2026-01-24,incomplete_attributes
+SKU-0294,Storage,0,7,82.1,0,2026-05-04,incomplete_attributes
+SKU-0295,Storage,0,10,44.71,0,2026-05-29,incomplete_attributes
+SKU-0301,Storage,103,3,89.84,0,2026-10-11,incomplete_attributes
+SKU-0309,Lighting,-20,14,31.84,1,2026-11-19,negative_stock
+SKU-0324,Storage,121,3,105.37,0,2026-10-09,incomplete_attributes
+SKU-0335,Lighting,78,14,66.72,0,2026-07-04,incomplete_attributes
+SKU-0336,Garden,0,3,62.26,0,2026-09-15,incomplete_attributes
+SKU-0345,Storage,1,21,40.51,0,2026-08-05,incomplete_attributes
+SKU-0346,Lighting,139,3,84.5,0,2026-08-30,incomplete_attributes
+SKU-0349,Storage,0,21,132.44,0,2026-06-28,incomplete_attributes
+SKU-0361,Storage,58,7,130.06,0,2026-08-26,incomplete_attributes
+SKU-0382,Safety Gear,91,7,56.67,0,2026-07-27,incomplete_attributes
+SKU-0384,Hand Tools,98,10,36.74,0,2026-01-05,incomplete_attributes
+SKU-0389,Garden,183,30,55.02,0,2026-03-25,incomplete_attributes
+SKU-0390,Safety Gear,214,30,,1,2026-06-19,missing_price
+SKU-0392,Lighting,0,10,25.5,0,2026-11-06,incomplete_attributes
+SKU-0395,Hand Tools,76,30,20.82,0,2026-05-18,incomplete_attributes
+SKU-0400,Storage,0,10,64.29,0,2026-10-14,incomplete_attributes
+SKU-0401,Garden,44,21,53.12,0,2026-06-04,incomplete_attributes
+SKU-0408,Lighting,210,30,39.01,0,2026-10-16,incomplete_attributes
+SKU-0427,Hand Tools,221,10,,1,2026-11-02,missing_price
+SKU-0431,Safety Gear,-5,5,42.36,1,2026-09-07,negative_stock
+SKU-0436,Safety Gear,0,30,19.33,0,2026-04-26,incomplete_attributes
+SKU-0455,Storage,246,10,,1,2026-03-09,missing_price
+SKU-0460,Storage,123,3,42.05,0,2026-02-22,incomplete_attributes
+SKU-0464,Garden,0,3,27.12,0,2026-07-16,incomplete_attributes
+SKU-0473,Hand Tools,138,14,15.94,0,2026-02-10,incomplete_attributes
+SKU-0476,Hand Tools,30,10,39.84,0,2026-03-31,incomplete_attributes
+SKU-0482,Safety Gear,30,5,53.15,0,2026-01-07,incomplete_attributes
+SKU-0483,Garden,0,7,53.36,0,2026-01-19,incomplete_attributes
+SKU-0486,Safety Gear,14,5,,1,2026-01-24,missing_price
+SKU-0493,Storage,16,5,109.63,0,2026-04-29,incomplete_attributes
+SKU-0503,Storage,143,21,87.02,0,2026-02-22,incomplete_attributes
+SKU-0506,Safety Gear,209,3,6.42,0,2026-11-27,incomplete_attributes
+SKU-0515,Safety Gear,230,30,55.6,0,2026-08-30,incomplete_attributes
+SKU-0521,Storage,45,10,15.31,0,2026-11-05,incomplete_attributes
+SKU-0533,Storage,0,5,44.94,0,2026-05-12,incomplete_attributes
+SKU-0535,Storage,97,7,86.44,0,2026-09-03,incomplete_attributes
+SKU-0536,Safety Gear,176,5,15.57,0,2026-01-18,incomplete_attributes
+SKU-0537,Lighting,0,7,85.94,0,2026-03-29,incomplete_attributes
+SKU-0547,Storage,0,10,75.11,0,2026-05-18,incomplete_attributes
+SKU-0549,Safety Gear,194,14,19.79,0,2026-07-18,incomplete_attributes
+SKU-0561,Lighting,13,21,,1,2026-07-10,missing_price
+SKU-0567,Hand Tools,225,30,18.44,0,2026-01-17,incomplete_attributes
+SKU-0571,Garden,67,21,101.73,0,2026-01-15,incomplete_attributes
+SKU-0573,Garden,69,21,56.23,0,2026-01-05,incomplete_attributes
+SKU-0574,Storage,166,5,94.16,0,2026-05-10,incomplete_attributes
+SKU-0580,Garden,0,30,37.95,0,2026-11-04,incomplete_attributes
+SKU-0592,Hand Tools,162,5,24.3,0,2026-08-20,incomplete_attributes
+SKU-0600,Hand Tools,187,5,18.98,0,2026-09-16,incomplete_attributes
+SKU-0174,Hand Tools,121,3,40.22,1,2026-06-17,duplicate_sku
+SKU-0127,Safety Gear,240,5,32.63,1,2026-03-18,duplicate_sku
+SKU-0376,Hand Tools,215,30,11.87,1,2026-01-25,duplicate_sku
+SKU-0039,Lighting,201,10,29.96,1,2026-10-12,duplicate_sku
+SKU-0385,Garden,0,30,58.86,1,2026-10-17,duplicate_sku
+SKU-0262,Safety Gear,209,14,35.77,0,2026-04-08,duplicate_sku;incomplete_attributes
+SKU-0548,Safety Gear,193,21,48.39,1,2026-06-26,duplicate_sku
+SKU-0050,Hand Tools,142,7,56.45,1,2026-03-10,duplicate_sku
+SKU-0050,Hand Tools,142,7,56.45,1,2026-03-10,duplicate_sku
+SKU-0111,Hand Tools,104,21,20.65,1,2026-07-08,duplicate_sku
+SKU-0021,Safety Gear,130,3,61.58,1,2026-11-24,duplicate_sku
+SKU-0050,Hand Tools,142,7,56.45,1,2026-03-10,duplicate_sku

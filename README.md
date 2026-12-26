@@ -29,8 +29,8 @@ Skills covered, as stated on the certificate:
 | 9 | Ethics and Bias in Data | Bias in data analysis; ethical use of data |
 | 10 | Take the Next Steps | Portfolio requirements; expanding analytics skills |
 
-## Active & Planned Projects
-- `projects/01-catalog-quality-audit/` — Catalog Data Quality, Stockout Risk & Automation Audit (anonymized/synthetic data only)
+## Projects
+- `projects/01-catalog-quality-audit/` — Catalog Data Quality, Stockout Risk & Automation Audit: runnable demo on synthetic data (Python, stdlib only)
 
 ## Learning Logs
 - `logs/module-01-02-reflection.md`
